@@ -1,0 +1,28 @@
+PS> python -m unittest discover -s tests -v   (cambio temporal del paso 31)
+test_filtrar_con_prioridad_invalida_lanza_value_error (test_tareas.TestPrioridad.test_filtrar_con_prioridad_invalida_lanza_value_error) ... ok
+test_filtrar_por_prioridad (test_tareas.TestPrioridad.test_filtrar_por_prioridad) ... ok
+test_prioridad_invalida_lanza_value_error_y_no_agrega (test_tareas.TestPrioridad.test_prioridad_invalida_lanza_value_error_y_no_agrega) ... ok
+test_prioridad_por_defecto_media (test_tareas.TestPrioridad.test_prioridad_por_defecto_media) ... ok
+test_prioridades_validas (test_tareas.TestPrioridad.test_prioridades_validas) ... ERROR
+test_regresion_pendientes_devuelve_copia_de_todas (test_tareas.TestPrioridad.test_regresion_pendientes_devuelve_copia_de_todas) ... ok
+test_agregar (test_tareas.TestTareas.test_agregar) ... ok
+test_titulo_vacio (test_tareas.TestTareas.test_titulo_vacio) ... ok
+
+======================================================================
+ERROR: test_prioridades_validas (test_tareas.TestPrioridad.test_prioridades_validas)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\einar\OneDrive\Documentos\Topicos_Regis\Labs\Lab_16\entregables\multiagentes_lab\tests\test_tareas.py", line 22, in test_prioridades_validas
+    self.assertEqual(agregar(tareas, f"Tarea {p}", p)["prioridad"], p)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\einar\OneDrive\Documentos\Topicos_Regis\Labs\Lab_16\entregables\multiagentes_lab\tareas.py", line 14, in agregar
+    prioridad = _validar_prioridad(prioridad)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\einar\OneDrive\Documentos\Topicos_Regis\Labs\Lab_16\entregables\multiagentes_lab\tareas.py", line 6, in _validar_prioridad
+    raise ValueError(f"Prioridad inválida: {prioridad!r}. Use alta, media o baja")
+ValueError: Prioridad inválida: 'urgente'. Use alta, media o baja
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (errors=1)

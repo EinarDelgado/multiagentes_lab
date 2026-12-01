@@ -1,0 +1,20 @@
+=== Paso 20: control mínimo de seguridad ===
+PS> búsqueda de secretos, tokens, datos personales y comandos peligrosos en los archivos a publicar
+Sin coincidencias en código ni workflow.
+
+PS> git status --short
+ M tareas.py
+ M tests/test_tareas.py
+?? .github/
+?? .gitignore
+?? evidencias/
+?? mcp_requisitos.py
+?? multiagentes.py
+
+PS> git diff --check
+(sin problemas de espacios)
+
+PS> python -m unittest discover -s tests -v
+Ran 8 tests in 0.000s
+
+OK

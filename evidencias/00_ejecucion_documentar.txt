@@ -1,0 +1,2 @@
+PS> python multiagentes.py
+Revise evidencias/04_readme_sugerido.md (no se escribió README.md).
