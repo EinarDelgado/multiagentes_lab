@@ -18,7 +18,7 @@ class TestPrioridad(unittest.TestCase):
 
     def test_prioridades_validas(self):
         tareas = []
-        for p in ("alta", "media", "baja"):
+        for p in ("alta", "media", "baja", "urgente"):  # PASO 31: cambio temporal, exige prioridad no definida
             self.assertEqual(agregar(tareas, f"Tarea {p}", p)["prioridad"], p)
 
     def test_prioridad_invalida_lanza_value_error_y_no_agrega(self):
