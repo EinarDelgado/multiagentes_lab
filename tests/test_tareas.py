@@ -47,6 +47,12 @@ class TestPrioridad(unittest.TestCase):
         self.assertEqual(resultado, tareas)
         self.assertIsNot(resultado, tareas)
 
+    def test_regresion_tareas_antiguas_sin_prioridad_cuentan_como_media(self):
+        tareas = [{"id": 1, "titulo": "Tarea creada antes del cambio"}]
+        agregar(tareas, "Nueva", "alta")
+        self.assertEqual([t["id"] for t in filtrar_por_prioridad(tareas, "media")], [1])
+        self.assertEqual([t["id"] for t in filtrar_por_prioridad(tareas, "alta")], [2])
+
 
 if __name__ == "__main__":
     unittest.main()
